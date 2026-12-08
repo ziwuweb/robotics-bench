@@ -28,6 +28,12 @@ to be fair and verifiable:
 Every case starts with a CPU tier that runs in ordinary Docker containers, and the CPU tier is a complete case on its
 own. An optional GPU tier on the bench's GPU pool will open later ([docs/LADDER.md](docs/LADDER.md)).
 
+## TaskGraph analysis
+
+[The DG-03 worked example](docs/TASKGRAPH.md) shows how sealed recordings can be compared to attribute a failed
+occluded-grasp run, target a harness improvement and verify it on the same and held-out instances. It is a design
+example, not a report of executed trials.
+
 ## Repository
 
 | Path | Content |
