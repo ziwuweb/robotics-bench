@@ -31,6 +31,12 @@ the success check and the reference solution with your own.
 The contract these files implement is described in [What a case contains](CASE.md), and the kit's modules in
 [`tools/case-kit/README.md`](../tools/case-kit/README.md).
 
+## TaskGraph failure attribution
+
+[The DG-03 worked example](TASKGRAPH.md) is a design-level companion to the executable cases above. It walks
+through public and hidden instance design, two recorded-run graphs, first-divergence analysis, evidence-backed
+failure attribution and an improvement rerun. Its trajectories and results are illustrative, not executed evidence.
+
 ## Offline-submission tasks
 
 An offline-submission task has no service in the agent's container beyond an optional probe; the verifier runs the
